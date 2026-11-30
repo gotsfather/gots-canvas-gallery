@@ -1,0 +1,34 @@
+name: Index
+
+# Writes index.json for what main holds, pinned to the commit the packages were checked at. Only a
+# change under canvases/ runs it, so the index's own commit never runs it again.
+on:
+  push:
+    branches: [main]
+    paths: ["canvases/**", "scripts/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: index
+  cancel-in-progress: false
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/check.mjs --write
+      - name: Commit the index
+        run: |
+          if git diff --quiet -- index.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          git commit -m "chore: write the index"
+          git push
