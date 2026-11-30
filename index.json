@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "commit": "c656ce6ba89457434933b331e53106cc97b21808",
+  "canvases": [
+    {
+      "slug": "habit-tracker",
+      "path": "canvases/habit-tracker/package.gots-canvas.json",
+      "sha256": "60cdb4ed9cd21b4758beaaebfe01353728a154513a46e37914ec94b9355875b6",
+      "size": 6770,
+      "version": "1.0.0",
+      "title": "Habit tracker",
+      "summary": "Tick off each day you kept a habit, and watch your streaks grow.",
+      "category": "Personal",
+      "mark": "repeat",
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    }
+  ]
+}
