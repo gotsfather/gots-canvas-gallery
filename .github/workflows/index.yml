@@ -1,11 +1,11 @@
 name: Index
 
 # Writes index.json for what main holds, pinned to the commit the packages were checked at. Only a
-# change under canvases/ runs it, so the index's own commit never runs it again.
+# change under canvases/, scripts/ or this file runs it, so the index's own commit never runs it again.
 on:
   push:
     branches: [main]
-    paths: ["canvases/**", "scripts/**"]
+    paths: ["canvases/**", "scripts/**", ".github/workflows/index.yml"]
   workflow_dispatch:
 
 permissions:
@@ -26,9 +26,9 @@ jobs:
       - run: node scripts/check.mjs --write
       - name: Commit the index
         run: |
-          if git diff --quiet -- index.json; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           git add index.json
+          if git diff --cached --quiet -- index.json; then exit 0; fi
           git commit -m "chore: write the index"
           git push
