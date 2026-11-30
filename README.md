@@ -1,1 +1,26 @@
-# gots-canvas-gallery
+# Gots canvas gallery
+
+The canvases the Gots app's **Gallery** offers. A bot's host reads `index.json` from this
+repository and installs a canvas by fetching its package at the commit the index pins and checking
+its SHA-256, then imports it as a foreign canvas: no web images, and its reads of the bot's own
+chats ask first.
+
+## Publishing a canvas
+
+1. In Gots, open the canvas, then **Options → Export** with *Include data* off.
+2. Add a folder `canvases/<slug>/` with:
+   - `package.gots-canvas.json`: the exported file, renamed.
+   - `store.json`: `{ "version": "1.0.0", "summary": "…", "category": "Personal" }`.
+3. Open a pull request. The **Check** job must pass.
+
+A store canvas carries no data and declares no tools. When you change a package, raise its
+`store.json` version. Categories: Personal, Work, Money, Learning, Health, Fun, Tools.
+
+Only the owner merges. After a merge, the **Index** job writes `index.json`.
+
+## Checking locally
+
+```sh
+node scripts/check.mjs                     # every canvas
+node scripts/check.mjs --base origin/main  # and the version bumps
+```
