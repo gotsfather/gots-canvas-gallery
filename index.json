@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "commit": "c656ce6ba89457434933b331e53106cc97b21808",
+  "commit": "f96f668928d34f2604fa3b1e1b9b28f095ca18e5",
   "canvases": [
     {
       "slug": "habit-tracker",
@@ -12,6 +12,20 @@
       "summary": "Tick off each day you kept a habit, and watch your streaks grow.",
       "category": "Personal",
       "mark": "repeat",
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "pocket",
+      "path": "canvases/pocket/package.gots-canvas.json",
+      "sha256": "fca492024dc0191e1840b9f5b4704e9c38fb89af067e14006bc392d86a9d21ba",
+      "size": 92503,
+      "version": "1.0.0",
+      "title": "Pocket",
+      "summary": "Save the links and quotes worth coming back to, then tag, star and archive them as you read.",
+      "category": "Personal",
+      "mark": "bookmark",
       "requires": {
         "plugin": "0.129.0"
       }
