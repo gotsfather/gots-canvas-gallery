@@ -1,17 +1,17 @@
 {
   "format": 1,
-  "commit": "3be42799a7fe34eaf74b2d4f340f69aa4cd22671",
+  "commit": "45c822aadc4deb1f6da37b64b08ed062e5aa6a2d",
   "canvases": [
     {
       "slug": "habit-tracker",
       "path": "canvases/habit-tracker/package.gots-canvas.json",
-      "sha256": "60cdb4ed9cd21b4758beaaebfe01353728a154513a46e37914ec94b9355875b6",
-      "size": 6770,
-      "version": "1.0.0",
+      "sha256": "44480d485ff1e54dd4b9f92d1a7ebbc976d1e2b8d1ae99569cf274b1f0fb298c",
+      "size": 89717,
+      "version": "2.0.0",
       "title": "Habit tracker",
-      "summary": "Tick off each day you kept a habit, and watch your streaks grow.",
+      "summary": "Your habits as a heat map: check off each day, watch the year fill in, and keep your streaks.",
       "category": "Personal",
-      "mark": "repeat",
+      "mark": "calendar",
       "requires": {
         "plugin": "0.129.0"
       }
