@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "commit": "81a7de001b9f314721e0ba11e6ca0f76dcd824b7",
+  "commit": "58f7281baa9d943fa0b7729bf6c425565c7475c7",
   "canvases": [
     {
       "slug": "habit-tracker",
@@ -26,6 +26,20 @@
       "summary": "Save the links and quotes worth coming back to, then tag, star and archive them as you read.",
       "category": "Personal",
       "mark": "bookmark",
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "recall",
+      "path": "canvases/recall/package.gots-canvas.json",
+      "sha256": "cc52cdb8881ba4ec5762aa3e48351682ce32f7c47689d8251357a4636aa3d75d",
+      "size": 128546,
+      "version": "1.0.0",
+      "title": "Recall",
+      "summary": "Turn what you learn into interactive questions, practise recall, and review at the right time with a personal study desk and widgets.",
+      "category": "Learning",
+      "mark": "layers",
       "requires": {
         "plugin": "0.129.0"
       }
