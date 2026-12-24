@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "commit": "39b838195a2fc5efe44aeb6c0159fc05a5769aee",
+  "commit": "19c3e1bbb1ecfa4a47e290a36b0f7bd92faddcd6",
   "canvases": [
     {
       "slug": "balloon-pop",
@@ -68,6 +68,20 @@
       "summary": "Plan the weekly menu, scale recipes, combine groceries automatically and cook one full-screen step at a time.",
       "category": "Personal",
       "mark": "chef-hat",
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "photo-journal",
+      "path": "canvases/photo-journal/package.gots-canvas.json",
+      "sha256": "e5831c3abd122a0701b0059beb9d480d112ae502d4ab8608606d8475ba409ba4",
+      "size": 75643,
+      "version": "1.0.0",
+      "title": "Photo journal",
+      "summary": "Keep each day in a photo and a line of words, then flip through them as film or spin back through the year.",
+      "category": "Personal",
+      "mark": "bookmark",
       "requires": {
         "plugin": "0.129.0"
       }
