@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "commit": "f96f668928d34f2604fa3b1e1b9b28f095ca18e5",
+  "commit": "81a7de001b9f314721e0ba11e6ca0f76dcd824b7",
   "canvases": [
     {
       "slug": "habit-tracker",
@@ -26,6 +26,20 @@
       "summary": "Save the links and quotes worth coming back to, then tag, star and archive them as you read.",
       "category": "Personal",
       "mark": "bookmark",
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "roam",
+      "path": "canvases/roam/package.gots-canvas.json",
+      "sha256": "c007947fb566289307a4c3facd04acf3e446488dcfa962fbaa71f1543d4aa11a",
+      "size": 286394,
+      "version": "1.0.0",
+      "title": "Roam — Travel Passport",
+      "summary": "A personal travel atlas, collectible landmark passport and wishlist.",
+      "category": "Personal",
+      "mark": "globe",
       "requires": {
         "plugin": "0.129.0"
       }
