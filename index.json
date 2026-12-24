@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "commit": "45c822aadc4deb1f6da37b64b08ed062e5aa6a2d",
+  "commit": "748925a730c2c5dc415a90cd76acc4deee856660",
   "canvases": [
     {
       "slug": "habit-tracker",
@@ -12,6 +12,20 @@
       "summary": "Your habits as a heat map: check off each day, watch the year fill in, and keep your streaks.",
       "category": "Personal",
       "mark": "calendar",
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "health",
+      "path": "canvases/health/package.gots-canvas.json",
+      "sha256": "70004cd04ef33d66a3cab63f22763e1caca0452fb463e16054979d1dbdc0af83",
+      "size": 102262,
+      "version": "1.0.0",
+      "title": "Health",
+      "summary": "Sleep, heart and steps from all your devices in one place, each compared with your own usual.",
+      "category": "Health",
+      "mark": "heart",
       "requires": {
         "plugin": "0.129.0"
       }
