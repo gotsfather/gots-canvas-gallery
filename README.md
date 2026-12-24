@@ -11,7 +11,8 @@ chats ask first.
 2. Add a folder `canvases/<slug>/` with:
    - `package.gots-canvas.json`: the exported file, renamed.
    - `store.json`: `{ "version": "1.0.0", "summary": "…", "category": "Personal" }`.
-3. Open a pull request. The **Check** job must pass.
+3. Open a pull request, one per canvas, titled `Add <Name> v1.0.0` or `Update <Name> to v1.1.0`, and
+   fill in [the template](.github/pull_request_template.md). The **Check** job must pass.
 
 A store canvas carries no data and declares no tools. When you change a package, raise its
 `store.json` version. Categories: Personal, Work, Money, Learning, Health, Fun, Tools.
