@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "commit": "7509cdf794fee5b8e0f766856e16fcf2dabe7703",
+  "commit": "a063cab663b0b781bbafa9e37491c74975f5da9f",
   "canvases": [
     {
       "slug": "balloon-pop",
@@ -10,6 +10,20 @@
       "version": "1.0.0",
       "title": "Balloon Pop",
       "summary": "Pop drifting balloons in a gentle colour and letter matching game with playful sounds and optional score goals.",
+      "category": "Fun",
+      "mark": "sparkles",
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "bubble-orchestra",
+      "path": "canvases/bubble-orchestra/package.gots-canvas.json",
+      "sha256": "e35c6a36b3e6d01e8a3d9d0a45b5f2ec4395cc33f8188ca2b7000ab51a37ef7c",
+      "size": 95492,
+      "version": "1.0.0",
+      "title": "Bubble Orchestra",
+      "summary": "A tranquil sensory playground of iridescent bubbles, distinctive pop animations and gentle optional sounds, with no scores or targets.",
       "category": "Fun",
       "mark": "sparkles",
       "requires": {
