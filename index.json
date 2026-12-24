@@ -1,7 +1,21 @@
 {
   "format": 1,
-  "commit": "748925a730c2c5dc415a90cd76acc4deee856660",
+  "commit": "7509cdf794fee5b8e0f766856e16fcf2dabe7703",
   "canvases": [
+    {
+      "slug": "balloon-pop",
+      "path": "canvases/balloon-pop/package.gots-canvas.json",
+      "sha256": "f88cd635ea0add14ab5ebc13806faa94089b0fe2da1550f5003e6ebd2fd6c0f1",
+      "size": 146406,
+      "version": "1.0.0",
+      "title": "Balloon Pop",
+      "summary": "Pop drifting balloons in a gentle colour and letter matching game with playful sounds and optional score goals.",
+      "category": "Fun",
+      "mark": "sparkles",
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
     {
       "slug": "habit-tracker",
       "path": "canvases/habit-tracker/package.gots-canvas.json",
