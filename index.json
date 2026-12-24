@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "commit": "a063cab663b0b781bbafa9e37491c74975f5da9f",
+  "commit": "39b838195a2fc5efe44aeb6c0159fc05a5769aee",
   "canvases": [
     {
       "slug": "balloon-pop",
@@ -110,6 +110,20 @@
       "summary": "A personal travel atlas, collectible landmark passport and wishlist.",
       "category": "Personal",
       "mark": "globe",
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "year-garden",
+      "path": "canvases/year-garden/package.gots-canvas.json",
+      "sha256": "91bcd7f7f7d23cdecfea2d78d6843ab5fd33037e66f86d10b0e269a548e25dbb",
+      "size": 70064,
+      "version": "1.0.0",
+      "title": "Year garden",
+      "summary": "Write a few lines a day and grow a flower for each one, until the year is a garden you can look back through.",
+      "category": "Personal",
+      "mark": "flower-2",
       "requires": {
         "plugin": "0.129.0"
       }
