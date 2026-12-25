@@ -1,17 +1,187 @@
 {
   "format": 1,
-  "commit": "3be42799a7fe34eaf74b2d4f340f69aa4cd22671",
+  "commit": "1b2687a9e8807e24c492a52081d115ec28c1799d",
+  "categories": [
+    "Journal",
+    "Health",
+    "Food",
+    "Travel",
+    "Reading",
+    "Learning",
+    "Play",
+    "Work",
+    "Money",
+    "Tools"
+  ],
   "canvases": [
+    {
+      "slug": "balloon-pop",
+      "path": "canvases/balloon-pop/package.gots-canvas.json",
+      "sha256": "f88cd635ea0add14ab5ebc13806faa94089b0fe2da1550f5003e6ebd2fd6c0f1",
+      "size": 146406,
+      "version": "1.0.0",
+      "title": "Balloon Pop",
+      "summary": "Pop drifting balloons in a gentle colour and letter matching game with playful sounds and optional score goals.",
+      "category": "Play",
+      "mark": "sparkles",
+      "screens": [
+        {
+          "dark": {
+            "path": "canvases/balloon-pop/screens/1-dark.webp",
+            "sha256": "e23c3d34dd6100a365729d8673ce9a6fc335cef4a6f5c651a6ae3dc3bc2427cc",
+            "size": 43038
+          },
+          "light": {
+            "path": "canvases/balloon-pop/screens/1-light.webp",
+            "sha256": "6b94424e55e92ccaac1baaca694fa76ab763eac5569cacc32046f2c16b4ef007",
+            "size": 45830
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/balloon-pop/screens/2-dark.webp",
+            "sha256": "231abb00148a9141a7c4ab59b8db5d3cc1a5fdbb3d9adf6bd1d10600b35316e5",
+            "size": 22978
+          },
+          "light": {
+            "path": "canvases/balloon-pop/screens/2-light.webp",
+            "sha256": "3a9cd0c66b3b1a0e2a8614e2a2a361a8c97070eee5866f6794faf1092813d6ce",
+            "size": 23606
+          }
+        }
+      ],
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "bubble-orchestra",
+      "path": "canvases/bubble-orchestra/package.gots-canvas.json",
+      "sha256": "e35c6a36b3e6d01e8a3d9d0a45b5f2ec4395cc33f8188ca2b7000ab51a37ef7c",
+      "size": 95492,
+      "version": "1.0.0",
+      "title": "Bubble Orchestra",
+      "summary": "A tranquil sensory playground of iridescent bubbles, distinctive pop animations and gentle optional sounds, with no scores or targets.",
+      "category": "Play",
+      "mark": "sparkles",
+      "screens": [
+        {
+          "dark": {
+            "path": "canvases/bubble-orchestra/screens/1-dark.webp",
+            "sha256": "cf17f845217ba27106a7bd070b1237944d285927fa81e787310222f2fda17519",
+            "size": 39788
+          },
+          "light": {
+            "path": "canvases/bubble-orchestra/screens/1-light.webp",
+            "sha256": "4ce130cec768c4d864b6752fb009eb294c77400711d10b9ed0583b847f14ff0d",
+            "size": 30580
+          }
+        }
+      ],
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
     {
       "slug": "habit-tracker",
       "path": "canvases/habit-tracker/package.gots-canvas.json",
-      "sha256": "60cdb4ed9cd21b4758beaaebfe01353728a154513a46e37914ec94b9355875b6",
-      "size": 6770,
-      "version": "1.0.0",
+      "sha256": "44480d485ff1e54dd4b9f92d1a7ebbc976d1e2b8d1ae99569cf274b1f0fb298c",
+      "size": 89717,
+      "version": "2.0.0",
       "title": "Habit tracker",
-      "summary": "Tick off each day you kept a habit, and watch your streaks grow.",
-      "category": "Personal",
-      "mark": "repeat",
+      "summary": "Your habits as a heat map: check off each day, watch the year fill in, and keep your streaks.",
+      "category": "Health",
+      "mark": "calendar",
+      "screens": [
+        {
+          "dark": {
+            "path": "canvases/habit-tracker/screens/1-dark.webp",
+            "sha256": "aa0296ecb263c273b5393c73b53b32c3226e42db6fb54a7161f12beda450ab3e",
+            "size": 50920
+          },
+          "light": {
+            "path": "canvases/habit-tracker/screens/1-light.webp",
+            "sha256": "a4d782ea0a6bfb940a5e4fd729b7584a44e7032755b885340da0191a763676eb",
+            "size": 52440
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/habit-tracker/screens/2-dark.webp",
+            "sha256": "fae1ad9e926ba8dd71365e08b573f85d51be4aa75305f885327f3a79416249d5",
+            "size": 32456
+          },
+          "light": {
+            "path": "canvases/habit-tracker/screens/2-light.webp",
+            "sha256": "47a6faf8f9ed1874c38b2446df5d922b9bd08f5530b8d0f2c0e4a8d1b431839c",
+            "size": 32854
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/habit-tracker/screens/3-dark.webp",
+            "sha256": "f5c173138a0897b6d452b8f4589a5f3ce700771dbf7ca96b5c7d49ec91b991a5",
+            "size": 49766
+          },
+          "light": {
+            "path": "canvases/habit-tracker/screens/3-light.webp",
+            "sha256": "bc15abf1bd20b31177bccf847b1376fa65638482678215828ad2d9607cc9211d",
+            "size": 54602
+          }
+        }
+      ],
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "health",
+      "path": "canvases/health/package.gots-canvas.json",
+      "sha256": "70004cd04ef33d66a3cab63f22763e1caca0452fb463e16054979d1dbdc0af83",
+      "size": 102262,
+      "version": "1.0.0",
+      "title": "Health",
+      "summary": "Sleep, heart and steps from all your devices in one place, each compared with your own usual.",
+      "category": "Health",
+      "mark": "heart",
+      "screens": [
+        {
+          "dark": {
+            "path": "canvases/health/screens/1-dark.webp",
+            "sha256": "f1c9a460af40c1beed6f1480a8886d9f27ed65c7b6f4dd06f534eedc959d7f42",
+            "size": 45092
+          },
+          "light": {
+            "path": "canvases/health/screens/1-light.webp",
+            "sha256": "618b70fe5515af5119c713a50e96b70e600d0c305b008556e25e54f40e57b646",
+            "size": 43296
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/health/screens/2-dark.webp",
+            "sha256": "cc209de925d0a91220b65b75d4ff288fa503e952a4d6703aa8a63b101468a6e5",
+            "size": 44194
+          },
+          "light": {
+            "path": "canvases/health/screens/2-light.webp",
+            "sha256": "c5c455572698cd7ce79f60c0440579dacb777b0c71dc7d0cc08541f09d71e6ed",
+            "size": 44194
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/health/screens/3-dark.webp",
+            "sha256": "4b0690b90c502d77eea27f2cf245bfc8548ec4353e30d5b62418b22569659811",
+            "size": 54096
+          },
+          "light": {
+            "path": "canvases/health/screens/3-light.webp",
+            "sha256": "de0020cbc01f6f2db8cf04e6e91db869297bdb3fb82c86e7ea26a4d6d6893280",
+            "size": 55336
+          }
+        }
+      ],
       "requires": {
         "plugin": "0.129.0"
       }
@@ -24,8 +194,86 @@
       "version": "1.0.0",
       "title": "Kitchen Studio",
       "summary": "Plan the weekly menu, scale recipes, combine groceries automatically and cook one full-screen step at a time.",
-      "category": "Personal",
+      "category": "Food",
       "mark": "chef-hat",
+      "screens": [
+        {
+          "dark": {
+            "path": "canvases/kitchen-studio/screens/1-dark.webp",
+            "sha256": "05bd7d72d0c871d7349a9b9be63c17a31e6bb0b3ee68c86ee7e525db0b3e7981",
+            "size": 63930
+          },
+          "light": {
+            "path": "canvases/kitchen-studio/screens/1-light.webp",
+            "sha256": "33ee3214dada1f6d7bb71cf686225ededb401dc3c03f5b71ed4bc01e1d251eeb",
+            "size": 67074
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/kitchen-studio/screens/2-dark.webp",
+            "sha256": "21147bdc2c392f616b667cd1d56f1c3b7dc54ecaa234f76dd28e6d44b32842fe",
+            "size": 67672
+          },
+          "light": {
+            "path": "canvases/kitchen-studio/screens/2-light.webp",
+            "sha256": "561cf4d9014e999984e8ac3661d5360d4a65bd9bc82cb0e91b4a9caeb207a391",
+            "size": 71976
+          }
+        }
+      ],
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "photo-journal",
+      "path": "canvases/photo-journal/package.gots-canvas.json",
+      "sha256": "e5831c3abd122a0701b0059beb9d480d112ae502d4ab8608606d8475ba409ba4",
+      "size": 75643,
+      "version": "1.0.0",
+      "title": "Photo journal",
+      "summary": "Keep each day in a photo and a line of words, then flip through them as film or spin back through the year.",
+      "category": "Journal",
+      "mark": "bookmark",
+      "screens": [
+        {
+          "dark": {
+            "path": "canvases/photo-journal/screens/1-dark.webp",
+            "sha256": "401956cfc30880a8ee48f29337baedf72233785acc03b90408f883340ee40e79",
+            "size": 52112
+          },
+          "light": {
+            "path": "canvases/photo-journal/screens/1-light.webp",
+            "sha256": "5f86c26f6345247b910cef424e05b0250c6900290b18748a4f3ffefc973c81b3",
+            "size": 52018
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/photo-journal/screens/2-dark.webp",
+            "sha256": "cfea37fb38319761392e4157b8481650559e475b8d7aa5aa98832ad7adf366d7",
+            "size": 81388
+          },
+          "light": {
+            "path": "canvases/photo-journal/screens/2-light.webp",
+            "sha256": "0946c827b4e551482a3c7b9a67b4417f2ab3130f0faaa61816e0032bc391e277",
+            "size": 87122
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/photo-journal/screens/3-dark.webp",
+            "sha256": "525027fa95bdf840df90e13594d053bad876c8262ac037764d20ea27bc089472",
+            "size": 39892
+          },
+          "light": {
+            "path": "canvases/photo-journal/screens/3-light.webp",
+            "sha256": "4112899a6a898fea310f5dfa05d6b4fcc396cb01db29bf5bd595cf68ba2dfbc2",
+            "size": 38554
+          }
+        }
+      ],
       "requires": {
         "plugin": "0.129.0"
       }
@@ -38,8 +286,22 @@
       "version": "1.0.0",
       "title": "Pocket",
       "summary": "Save the links and quotes worth coming back to, then tag, star and archive them as you read.",
-      "category": "Personal",
+      "category": "Reading",
       "mark": "bookmark",
+      "screens": [
+        {
+          "dark": {
+            "path": "canvases/pocket/screens/1-dark.webp",
+            "sha256": "56e2ca3e78b4b436001ccc36a7d7844eb32594792b5dae2071ac0ed16fc82106",
+            "size": 49980
+          },
+          "light": {
+            "path": "canvases/pocket/screens/1-light.webp",
+            "sha256": "afbb931bf0ae14be20f6d6d52e8c1e38b1652eda81bb99d02b9c8c3f8ba910ba",
+            "size": 47184
+          }
+        }
+      ],
       "requires": {
         "plugin": "0.129.0"
       }
@@ -54,6 +316,44 @@
       "summary": "Turn what you learn into interactive questions, practise recall, and review at the right time with a personal study desk and widgets.",
       "category": "Learning",
       "mark": "layers",
+      "screens": [
+        {
+          "dark": {
+            "path": "canvases/recall/screens/1-dark.webp",
+            "sha256": "317f60182ab6c83086c53ba792ab0db247e4fdf24ffb3c26c7986a397b97c07b",
+            "size": 50066
+          },
+          "light": {
+            "path": "canvases/recall/screens/1-light.webp",
+            "sha256": "40973853b6125bc38190d625ac49c279c3dfdc8bc52d5834b11f0ab1acd75816",
+            "size": 49742
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/recall/screens/2-dark.webp",
+            "sha256": "8c16f426122c4ca2e868917b3e25db592d7ce4d0a2c7dbabe4b83633e562b382",
+            "size": 35794
+          },
+          "light": {
+            "path": "canvases/recall/screens/2-light.webp",
+            "sha256": "79e8cc7c4a8684c32ea32eb5e970a440696b9264c3c51949280d2df61edff537",
+            "size": 36170
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/recall/screens/3-dark.webp",
+            "sha256": "a52e6e271abc6d395720cbf04621f0ade4354ed815e061252193021e4db66cef",
+            "size": 29248
+          },
+          "light": {
+            "path": "canvases/recall/screens/3-light.webp",
+            "sha256": "9f7fed87bef4aa5bfa4911a6a8257277c965f5b5d4e0a20f81bf314fe5f6dd7a",
+            "size": 30424
+          }
+        }
+      ],
       "requires": {
         "plugin": "0.129.0"
       }
@@ -66,8 +366,98 @@
       "version": "1.0.0",
       "title": "Roam — Travel Passport",
       "summary": "A personal travel atlas, collectible landmark passport and wishlist.",
-      "category": "Personal",
+      "category": "Travel",
       "mark": "globe",
+      "screens": [
+        {
+          "dark": {
+            "path": "canvases/roam/screens/1-dark.webp",
+            "sha256": "054d76812803ffc52aa3787d513358d54d3c1241ef1628c89c3b882d60a0877c",
+            "size": 62042
+          },
+          "light": {
+            "path": "canvases/roam/screens/1-light.webp",
+            "sha256": "a4dad945924ce28078bc42bca66b253eafb1eaf67cb8fd510b32cdf66aef1479",
+            "size": 64382
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/roam/screens/2-dark.webp",
+            "sha256": "75a4e81c9039b39df7be7ac06be965980f6173b11a7b4d40db962ce038b2a827",
+            "size": 56494
+          },
+          "light": {
+            "path": "canvases/roam/screens/2-light.webp",
+            "sha256": "b8e7bfe7208ef2012093610531304bf6b7c9e0ba07752a3bd58a6bce92025461",
+            "size": 57684
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/roam/screens/3-dark.webp",
+            "sha256": "0a1507e35f7e19bafb0f92a72c66365fc0a6a6efe60d34549b88f18c234c0595",
+            "size": 30868
+          },
+          "light": {
+            "path": "canvases/roam/screens/3-light.webp",
+            "sha256": "6aaf64895c28ce24e29a8b6c7ed5132563255d6c28fc23eba812fe2dfce9285a",
+            "size": 29826
+          }
+        }
+      ],
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "year-garden",
+      "path": "canvases/year-garden/package.gots-canvas.json",
+      "sha256": "91bcd7f7f7d23cdecfea2d78d6843ab5fd33037e66f86d10b0e269a548e25dbb",
+      "size": 70064,
+      "version": "1.0.0",
+      "title": "Year garden",
+      "summary": "Write a few lines a day and grow a flower for each one, until the year is a garden you can look back through.",
+      "category": "Journal",
+      "mark": "flower-2",
+      "screens": [
+        {
+          "dark": {
+            "path": "canvases/year-garden/screens/1-dark.webp",
+            "sha256": "c04ca4364045e491ee6af1809e506c8f8eb5127deff3d371eecc271cb35bfee1",
+            "size": 75690
+          },
+          "light": {
+            "path": "canvases/year-garden/screens/1-light.webp",
+            "sha256": "e66883d9b9345a54d01dcc958bb71eeb5a25df2258243d52d8648cc5fbe86c41",
+            "size": 74750
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/year-garden/screens/2-dark.webp",
+            "sha256": "3fedcea18591f66872186f8c0c417b5090333dbb03c7804fa57fcd3e8c1f0170",
+            "size": 44868
+          },
+          "light": {
+            "path": "canvases/year-garden/screens/2-light.webp",
+            "sha256": "934a4aceaa01875f9a39c911650f99d5414252c77f4c57ec23d8daff3d587458",
+            "size": 44690
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/year-garden/screens/3-dark.webp",
+            "sha256": "e27ead1655f72d2a78f183291f3e760e020412502e37254d48fa7ac8c3939110",
+            "size": 35806
+          },
+          "light": {
+            "path": "canvases/year-garden/screens/3-light.webp",
+            "sha256": "bd64a931a547422678bd46bac78352960e23519d999f27727748a4251d8c82a0",
+            "size": 36232
+          }
+        }
+      ],
       "requires": {
         "plugin": "0.129.0"
       }
