@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "commit": "1b2687a9e8807e24c492a52081d115ec28c1799d",
+  "commit": "f92060d3f442a95ad8dc6a77327009f8c54e97f9",
   "categories": [
     "Journal",
     "Health",
@@ -403,6 +403,58 @@
             "path": "canvases/roam/screens/3-light.webp",
             "sha256": "6aaf64895c28ce24e29a8b6c7ed5132563255d6c28fc23eba812fe2dfce9285a",
             "size": 29826
+          }
+        }
+      ],
+      "requires": {
+        "plugin": "0.129.0"
+      }
+    },
+    {
+      "slug": "time-capsule",
+      "path": "canvases/time-capsule/package.gots-canvas.json",
+      "sha256": "db28fbdb263293a034ff637252cf9f1d7f663929abf717b45edb3b458870d2bd",
+      "size": 100709,
+      "version": "1.0.0",
+      "title": "Time Capsule",
+      "summary": "Keep the little things: collect memories, revisit your personal timeline and seal letters to your future self.",
+      "category": "Journal",
+      "mark": "mail",
+      "screens": [
+        {
+          "dark": {
+            "path": "canvases/time-capsule/screens/1-dark.webp",
+            "sha256": "860ecfaedecd67a69eacae0dcd1e1bd2ad9be4c8d8f772cb39402b7d9d26a4f6",
+            "size": 63448
+          },
+          "light": {
+            "path": "canvases/time-capsule/screens/1-light.webp",
+            "sha256": "ea2f6c8057f6ea025beea7c24423c1e000075a5b816b9dc0e004bf0357a54904",
+            "size": 64114
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/time-capsule/screens/2-dark.webp",
+            "sha256": "2c22c90f845fef86c0b0d44871f6df3e77d8b3e5958989ce50bd8acd6adad7d3",
+            "size": 54860
+          },
+          "light": {
+            "path": "canvases/time-capsule/screens/2-light.webp",
+            "sha256": "c5494a357c9401ea1ada213081b2f310882cb7b2e735c8ce1881470000fdb9ff",
+            "size": 59174
+          }
+        },
+        {
+          "dark": {
+            "path": "canvases/time-capsule/screens/3-dark.webp",
+            "sha256": "4a2d8e851aea675a310a4e38e7bcb3bfb0e9f83509161d6d0daa6915336c4fe1",
+            "size": 70892
+          },
+          "light": {
+            "path": "canvases/time-capsule/screens/3-light.webp",
+            "sha256": "b76fa08a05cba1948c2889fbebea732b0b0fcba160b90b5b9bc08f4ac6bd9aae",
+            "size": 76510
           }
         }
       ],
