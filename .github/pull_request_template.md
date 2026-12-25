@@ -21,7 +21,7 @@ One canvas per pull request. Leave index.json alone: a job writes it after the m
 
 ## Screenshots
 
-<!-- With made-up data only. -->
+<!-- With made-up data only. The ones in screens/ are what the Marketplace shows; add wide ones here. -->
 
 |       | Light | Dark |
 | ----- | ----- | ---- |
@@ -34,6 +34,7 @@ One canvas per pull request. Leave index.json alone: a job writes it after the m
 - [ ] Imported into Gots, and it opens empty with a clear first step
 - [ ] Looked at in light and dark, at 390, 768 and 1280px
 - [ ] Every widget size looked at in light and dark, or it has no widget
+- [ ] `screens/` holds one to four phone screenshots, light and dark
 - [ ] No personal data, keys or private notes in the page, its memory or its tests
 - [ ] Artwork, icons and names are original or properly licensed
 
